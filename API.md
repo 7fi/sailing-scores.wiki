@@ -76,12 +76,6 @@ The **Access** column below says who can use each route:
 | GET | `/api/teams/{team}?season=` | Public | A team's regattas in one season (default: the current one). |
 | GET | `/api/teams/{team}/roster?season=` | Public | A team's roster in one season. |
 
-## `/api/sailors`
-
-| Method | Route | Access | Used for |
-|---|---|---|---|
-| GET | `/api/sailors/{sailor}` | Public | A sailor and their results. The pages use `/api/profiles/{slug}` instead, which adds follows and accounts. |
-
 ## `/api/venues`
 
 | Method | Route | Access | Used for |
