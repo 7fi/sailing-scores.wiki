@@ -6,6 +6,46 @@ Sailing Scores scores college (ICSA) fleet-racing regattas and publishes the res
 
 Each class is a MySQL table (`server/db/migrations/`), except **Place**, which comes from the Open-Meteo geocoding API. Attributes leave out ids, foreign keys and timestamps that only record changes.
 
+## User types
+
+Anyone can read the results without an account. Logging in adds features, and roles add permissions on top of that. Roles stack: one account can be a sailor, a team's coach and a site admin at once.
+
+### Visitor (logged out)
+- **Wants:** to check the standings at a regatta in progress, look up a team or sailor, or see the wind at a venue.
+- **Can:** browse everything public: standings, full scores, who sailed (RP), sail rotations, teams and rosters, sailor profiles, venues, and the weather place search.
+- **Can't:** follow anyone, save places or edit anything. Trying to sends them to log in. They have no account, so they aren't a class in the diagram.
+
+### Sailor (logged in)
+- **Wants:** their own results in one place, and to keep up with teammates and rivals.
+- **Can:**
+  - claim their sailor record, so their regattas show on their profile (a manager of their team approves the claim);
+  - follow sailors and other accounts;
+  - save places from the weather search;
+  - see a "For you" column on the home page;
+  - edit their name, class year and password.
+- **Privacy:** their email, saved places and list of followers are visible only to them.
+- **In the diagram:** User, with its Profile and a claimed Sailor.
+
+### Team manager (coach, captain or manager)
+- **Wants:** an accurate roster and record for their team, and an easy way to run the regattas their team hosts.
+- **Can:** everything a sailor can, plus:
+  - edit the team's season roster and its managers;
+  - approve claims on the team's sailors;
+  - enter RP (who sailed which race) for the team's boats at any regatta;
+  - create regattas and score the ones the team hosts: details, teams, sail rotation, finishes by sail number, penalties and finalizing.
+- **Scorers:** a regatta's scorers can add other accounts as scorers, who can then score that one regatta without managing a team.
+- **In the diagram:** TeamManager and RegattaScorer.
+
+### Site admin
+- **Wants:** correct data across the site, and the right people in the right roles.
+- **Can:** everything above, for every team and regatta, plus:
+  - grant or remove site admin and team roles at `/admin/users`;
+  - add seasons;
+  - decide any sailor claim;
+  - reopen a finalized regatta;
+  - set venue locations.
+- **In the diagram:** SiteAdmin.
+
 ## How it maps to the reference diagram
 
 | Reference diagram | In Sailing Scores |
