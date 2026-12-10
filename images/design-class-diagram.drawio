@@ -920,6 +920,79 @@
             <mxPoint x="-127" y="9" as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="c301" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#f1f5f9;strokeColor=#475569;swimlaneFillColor=#ffffff;rounded=0;" value="Rotation" vertex="1">
+          <mxGeometry height="84" width="170" x="1540" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="c302" parent="c301" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ style: standard | swap | none" vertex="1">
+          <mxGeometry height="18" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c303" parent="c301" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ racesPerSet: Integer" vertex="1">
+          <mxGeometry height="18" width="170" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c304" parent="c301" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="4" width="170" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c305" parent="c301" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ sailFor(entry, race): String" vertex="1">
+          <mxGeometry height="18" width="170" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c306" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#f1f5f9;strokeColor=#475569;swimlaneFillColor=#ffffff;rounded=0;" value="RotationSail" vertex="1">
+          <mxGeometry height="66" width="170" x="1540" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="c307" parent="c306" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ division: A | B | C | D" vertex="1">
+          <mxGeometry height="18" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c308" parent="c306" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+ sail: String" vertex="1">
+          <mxGeometry height="18" width="170" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c309" parent="c306" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="4" width="170" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c310" edge="1" parent="1" source="c74" style="html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;fontSize=11;strokeColor=#475569;labelBackgroundColor=#ffffff;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.95;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c301" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1127" y="170" />
+              <mxPoint x="1625" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c311" connectable="0" parent="c310" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=left;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint x="4" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c312" connectable="0" parent="c310" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=right;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint x="-4" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c313" edge="1" parent="1" source="c301" style="html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;fontSize=11;strokeColor=#475569;labelBackgroundColor=#ffffff;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c306" value="">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c314" connectable="0" parent="c313" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=left;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint x="6" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c315" connectable="0" parent="c313" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=right;" value="*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint x="-4" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c316" edge="1" parent="1" source="c95" style="html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;fontSize=11;strokeColor=#475569;labelBackgroundColor=#ffffff;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=1;exitY=0.3333;exitDx=0;exitDy=0;entryX=0;entryY=0.697;entryDx=0;entryDy=0;" target="c306" value="first sail">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c317" connectable="0" parent="c316" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=left;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" as="geometry">
+            <mxPoint x="4" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c318" connectable="0" parent="c316" style="edgeLabel;resizable=0;html=1;fontSize=10;labelBackgroundColor=none;verticalAlign=bottom;align=right;" value="*" vertex="1">
+          <mxGeometry relative="1" x="0.85" as="geometry">
+            <mxPoint x="-4" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
