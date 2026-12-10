@@ -34,7 +34,7 @@ The **Access** column below says who can use each route:
 |---|---|---|---|
 | GET | `/api/me` | Public | Who is logged in, whether they're a site admin, the teams they manage and the sailor they've claimed. Empty when logged out. Drives the header and which links each page shows. |
 | GET | `/api/me/home` | Logged in | The home page's "For you" column: your recent regattas, results of people you follow, regattas you score, your saved places. |
-| GET | `/api/me/overview` | Logged in | Your profile page's lists of regattas to score and sailor claims to review. |
+| GET | `/api/me/overview?season=` | Logged in | Your profile page's regattas to score, one season at a time (default: the latest season you score in), the seasons you score in, and sailor claims to review. |
 | GET | `/api/me/profile` | Logged in | Your own details for the profile editor, including your email. |
 | PUT | `/api/me/profile` | Logged in | Change your name and class year. |
 | POST | `/api/me/claim` | Logged in | Ask to link a sailor record to your account. A manager of the sailor's team approves it. |
