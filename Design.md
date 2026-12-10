@@ -42,8 +42,6 @@ Each class is a MySQL table (`server/db/migrations/`), except **Place**, which c
 
 ## Editing the diagram
 
-The source is [`images/design-class-diagram.mmd`](images/design-class-diagram.mmd), a Mermaid class diagram that uses the ELK layout. To regenerate the image:
+The diagram is drawn in [draw.io](https://www.diagrams.net). The source is [`images/design-class-diagram.drawio`](images/design-class-diagram.drawio), and the PNG above also contains a copy of the diagram, so either file can be opened in draw.io: in the browser at app.diagrams.net, in the desktop app, or in VS Code with the Draw.io Integration extension.
 
-```sh
-npx -p @mermaid-js/mermaid-cli mmdc -i images/design-class-diagram.mmd -o images/design-class-diagram.png -b white -s 3
-```
+After editing, export with File → Export as → PNG at 200% zoom, with "Include a copy of my diagram" checked. Save it over `images/design-class-diagram.png`, save the `.drawio` file too, and push both to the wiki.
